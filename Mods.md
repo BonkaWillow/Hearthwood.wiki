@@ -5,8 +5,12 @@ Here on The Ol' Rustbucket we use a number of server-side mods to optimize and i
 A server-side mod is a mod that is only required to be installed on the minecraft server. This allows for vanilla minecraft clients to join the server without any issue. Unless stated otherwise all server side mods will be able to be used by the vanilla client
 
 ## Mods We Use:
-* Fabric Carpet
-* Carpet-extra
-* Carpet-TIS-Addition
-* Carpet-addons
-* Minitweaks 
+* [Fabric Carpet](https://github.com/yubachu/Rustbucket/wiki/Carpet-Mod)
+* [Carpet-extra](https://github.com/yubachu/Rustbucket/wiki/Carpet-extra)
+* [Carpet-TIS-Addition](https://github.com/yubachu/Rustbucket/wiki/Carpet-TIS-Addition)
+* [Carpet-addons](https://github.com/yubachu/Rustbucket/wiki/Carpet-addons)
+* [Minitweaks](https://github.com/yubachu/Rustbucket/wiki/Minitweaks)
+
+
+### List of all enabled Carpet mod features:
+- https://github.com/yubachu/Rustbucket/wiki/carpet-mod-all-features
