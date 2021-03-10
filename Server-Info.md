@@ -1,6 +1,6 @@
 ### Server IP: 
 
-- `rb.yubcloud.net`
+- `check discord`
 
 ***
 ### Seed:
