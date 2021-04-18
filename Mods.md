@@ -1,4 +1,4 @@
-Here on The Ol' Rustbucket we use a number of server-side mods to optimize and improve performance. This also enables us to add interesting and unique features that are not part of the vanilla experiance.
+Here on Hearthwood we use a number of server-side mods to optimize and improve performance. This also enables us to add interesting and unique features that are not part of the vanilla experiance.
 
 > What is a server-side mod?
 
