@@ -13,4 +13,4 @@ A server-side mod is a mod that is only required to be installed on the minecraf
 
 
 ### List of all enabled Carpet mod features:
-- https://github.com/yubachu/Hearthwood/wiki/carpet-mod-all-features
+- https://github.com/BonkaWillow/Hearthwood/wiki/Carpet-Mod-All-Features#the-list
