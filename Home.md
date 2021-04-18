@@ -1,6 +1,6 @@
-# Welcome to The Ol' Rustbucket Wiki!
+# Welcome to The Hearthwood Wiki!
 
-If you have stumbled accross this wiki then you are either _very_ lost or are from the minecraft server "The Ol' Rustbucket". 
+If you have stumbled accross this wiki then you are either _very_ lost or are from the minecraft server "Hearthwood". 
 
 Either way, Welcome! This is a place that will catalog all of the important things from the server in an easy to navigate manner.
 
