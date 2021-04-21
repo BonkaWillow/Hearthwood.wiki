@@ -1,3 +1,17 @@
-Datapack that makes leaves generated from trees  decay faster if the host tree logs/other connecting tree logs are broken,
+Datapack to make leaves decay faster
 
-This does not effected the loot drops from trees (apples, sticks, saplings) nor does it effect player-placed leaves.
+***
+### Features:
+* Leaves only decay faster than normal if:
+  * The player is in survival
+  *  The leaves have been generated from a growing sapling/world gen
+
+* Player-placed leaves are left untouched
+
+* The drop rate for leaf-related items is the same
+
+***
+### How to:
+1. Be in survival mode 
+
+2. Break all logs that are connected to the tree's leaves
