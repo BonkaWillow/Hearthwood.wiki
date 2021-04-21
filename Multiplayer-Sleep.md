@@ -1,4 +1,4 @@
-This datapack enabled a single-player to sleep and skip the night.
+This datapack enables a single-player to sleep and skip the night.
 
 ***
 ### Features:
