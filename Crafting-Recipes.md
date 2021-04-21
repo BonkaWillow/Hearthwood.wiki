@@ -34,3 +34,29 @@ Through datapacks many crafting recipes have been changed for quality of life
 
 * Armor Stand Editor
   * Crafting together an armor stand + stick will give you an armor stand editor
+
+***
+### More Blocks:
+
+* Trapdoors:
+  * Trapdoors now give 12 instead of 3
+
+* More Bark:
+  * Bark gives 4 instead of 3
+
+* More Stairs:
+  * Stairs give 8 instead of 4
+
+* More Bricks:
+  * Bricks craft into 4 brick blocks instead of 1
+
+***
+### Craftables:
+  * Gravel:
+    * 4 flint crafts into 1 gravel
+
+  * Horse Armor:
+     * All horse armor is craftable
+
+  * Name Tags
+    * Name tags can be crafted
